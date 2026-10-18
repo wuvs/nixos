@@ -8,6 +8,7 @@
     ];
     extensions = [
       {id = "aeblfdkhhhdcdjpifhhbdiojplfjncoa";}
+      {id = "ddkjiahejlhfcafbddmgiahcphecmpfh";}
     ];
   };
 }

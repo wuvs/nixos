@@ -18,6 +18,9 @@
     protobuf
     postgresql
     buf
+    openssl_4_0
+    ventoy
+    bc
   ];
 
   programs.jq = {

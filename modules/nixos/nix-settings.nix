@@ -44,5 +44,9 @@
       "steam-original"
       "steam-run"
       "steam-unwrapped"
+      "ventoy"
     ];
+  nixpkgs.config.permittedInsecurePackages = [
+    "ventoy-1.1.18"
+  ];
 }
