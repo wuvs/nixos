@@ -35,6 +35,7 @@
       "discord"
       "discord-unwrapped"
       "datagrip"
+      "libsciter"
       "nvidia-persistenced"
       "nvidia-settings"
       "nvidia-x11"

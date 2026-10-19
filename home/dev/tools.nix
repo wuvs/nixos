@@ -21,6 +21,7 @@
     openssl_4_0
     ventoy
     bc
+    unzip
   ];
 
   programs.jq = {
