@@ -48,7 +48,7 @@ in {
       lockscreen.transition = [];
 
       lockscreen_widgets = {
-        enabled = false;
+        enabled = true;
         schema_version = 2;
         widget_order = ["lockscreen-login-box@${host.monitor}"];
 
@@ -70,7 +70,7 @@ in {
           type = "login_box";
 
           settings = {
-            background_color = "surface_variant";
+            background_color = "surface_container";
             background_opacity = 0.88;
             background_radius = 12.0;
             center_password_text = false;
@@ -84,6 +84,21 @@ in {
             show_session_buttons = true;
             show_unlock_hint = true;
             show_weather = true;
+          };
+        };
+
+        widget."lockscreen-widget-0000000000000001" = {
+          box_height = 0.0;
+          box_width = 0.0;
+          cx = 1920.0;
+          cy = 1080.0;
+          placement_height = 2160.0;
+          placement_width = 3840.0;
+          rotation = 0.0;
+          type = "clock";
+
+          settings = {
+            background = false;
           };
         };
       };
@@ -107,7 +122,7 @@ in {
 
         templates = {
           builtin_ids = ["btop" "gtk3" "gtk4" "hyprland" "kitty" "qt"];
-          community_ids = ["claude-code" "brave-origin" "fastfetch" "pywalfox" "zed" "tmux" "fzf" "discord" "bat" "yazi" "spicetify"];
+          community_ids = ["claude-code" "brave-origin" "fastfetch" "pywalfox" "zed" "tmux" "fzf" "discord" "bat" "yazi" "spicetify" "opencode"];
         };
       };
 

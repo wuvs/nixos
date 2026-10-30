@@ -14,6 +14,11 @@
       flake = false;
     };
 
+    apollo-skills = {
+      url = "github:apollographql/skills";
+      flake = false;
+    };
+
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -20,6 +20,7 @@
     ../../modules/nixos/scanning.nix
     ../../modules/nixos/session.nix
     ../../modules/nixos/steam.nix
+    ../../modules/nixos/usb.nix
     ../../modules/nixos/users.nix
     ../../modules/nixos/virtualisation.nix
   ];

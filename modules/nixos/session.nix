@@ -5,8 +5,23 @@
     withUWSM = true;
   };
 
-  services.displayManager.noctalia-greeter.enable = true;
-
+  services.displayManager.noctalia-greeter = {
+    enable = true;
+    settings = {
+      session = {
+        default = "Hyprland (uwsm-managed)";
+      };
+      appearance = {
+        hide_logo = true;
+      };
+      clock = {
+        enabled = true;
+        position = "above-panel";
+        time_format = "{:%H:%M}";
+        date_format = "%A, %x";
+      };
+    };
+  };
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
 

@@ -9,7 +9,6 @@
     ./naps2.nix
     ./nmap.nix
     ./proton-vpn.nix
-    ./rustdesk.nix
     ./slack.nix
     ./spotify.nix
     ./vlc.nix

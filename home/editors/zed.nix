@@ -66,6 +66,7 @@
     };
     extensions = [
       "ansible"
+      "depsy-lsp"
       "docker-compose"
       "dockerfile"
       "elixir"

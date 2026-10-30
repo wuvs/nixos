@@ -18,10 +18,19 @@
     protobuf
     postgresql
     buf
-    openssl_4_0
+    openssl_4_1
     ventoy
     bc
     unzip
+    github-cli
+    actionlint
+    cargo-deny
+    cargo-fuzz
+    git-cliff
+    oha
+    ghz
+    shellcheck
+    awscli2
   ];
 
   programs.jq = {
