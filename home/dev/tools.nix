@@ -31,6 +31,7 @@
     ghz
     shellcheck
     awscli2
+    cosign
   ];
 
   programs.jq = {
