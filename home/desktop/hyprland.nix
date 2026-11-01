@@ -2,6 +2,7 @@
   config,
   host,
   lib,
+  pkgs,
   ...
 }: {
   xdg.configFile."uwsm/env".source = "${config.home.sessionVariablesPackage}/etc/profile.d/hm-session-vars.sh";
@@ -95,6 +96,10 @@
           force_default_wallpaper = 0;
           disable_hyprland_logo = true;
         };
+
+        exec-once = [
+          "${pkgs.pywalfox-native}/bin/pywalfox start"
+        ];
 
         input = {
           kb_layout = "us";
