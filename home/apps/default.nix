@@ -8,6 +8,7 @@
     ./jetbrains.nix
     ./naps2.nix
     ./nmap.nix
+    ./prism.nix
     ./proton-vpn.nix
     ./slack.nix
     ./spotify.nix

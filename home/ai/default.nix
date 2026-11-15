@@ -1,6 +1,6 @@
 {...}: {
   imports = [
     ./claude.nix
-    ./opencode.nix
+    # ./opencode.nix
   ];
 }

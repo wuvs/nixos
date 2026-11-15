@@ -22,6 +22,12 @@
     extraConfig = ''
       require("noctalia").apply_theme()
 
+      hl.on("workspace.created", function(ws)
+        if ws.name == "special:dropdown" and ws.is_empty then
+          hl.exec_cmd("uwsm-app -- kitty --class kitty-dropdown")
+        end
+      end)
+
       local noctalia_colors = require("noctalia").colors
 
       local function with_alpha(color, alpha)
@@ -55,6 +61,7 @@
           mode = host.mode;
           position = "0x0";
           scale = 1;
+          supports_hdr = -1;
         }
       ];
 
@@ -330,10 +337,6 @@
           persistent = true;
           default_name = "design";
         }
-        {
-          workspace = "special:dropdown";
-          on_created_empty = "uwsm-app -- kitty --class kitty-dropdown";
-        }
       ];
 
       bind =
@@ -343,7 +346,7 @@
           {_args = [(lib.generators.mkLuaInline ''mod .. " + grave"'') (lib.generators.mkLuaInline ''hl.dsp.workspace.toggle_special("dropdown")'')];}
           {_args = [(lib.generators.mkLuaInline ''mod .. " + V"'') (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard")'')];}
           {_args = [(lib.generators.mkLuaInline ''mod .. " + L"'') (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("noctalia msg session lock")'')];}
-          {_args = [(lib.generators.mkLuaInline ''mod .. " + B"'') (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("brave-origin")'')];}
+          {_args = [(lib.generators.mkLuaInline ''mod .. " + B"'') (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("firefox")'')];}
           {_args = [(lib.generators.mkLuaInline ''mod .. " + E"'') (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("uwsm-app -- kitty yazi")'')];}
           {_args = [(lib.generators.mkLuaInline ''mod .. " + P"'') (lib.generators.mkLuaInline "hl.dsp.window.pseudo()")];}
           {_args = [(lib.generators.mkLuaInline ''mod .. " + F"'') (lib.generators.mkLuaInline ''hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" })'')];}
