@@ -17,11 +17,11 @@
       discordBranch = "stable";
     };
     vencord.settings = {
-      autoUpdate = false;
-      autoUpdateNotifications = false;
+      autoUpdate = true;
+      autoUpdateNotifications = true;
       disableMinSize = true;
       enabledThemes = ["noctalia.theme.css"];
-      notifyAboutUpdates = false;
+      notifyAboutUpdates = true;
       plugins = {
         FakeNitro = {
           enabled = true;

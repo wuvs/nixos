@@ -34,6 +34,8 @@
     zip
     powershell
     osslsigncode
+    pkg-config
+    logrotate
   ];
 
   programs.jq = {

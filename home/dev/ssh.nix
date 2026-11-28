@@ -13,8 +13,28 @@ in {
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    settings."*" = {
-      IdentityAgent = onePassPath;
+    settings = {
+      "*" = {
+        IdentityAgent = onePassPath;
+      };
+      "github.com" = {
+        IdentityFile = "${config.home.homeDirectory}/.ssh/wuvs.pub";
+        IdentitiesOnly = true;
+      };
+      "github.com-zrbx9803" = {
+        HostName = "github.com";
+        User = "git";
+        IdentityFile = "${config.home.homeDirectory}/.ssh/zrbx9803.pub";
+        IdentitiesOnly = true;
+      };
     };
   };
+
+  home.file.".ssh/wuvs.pub".text = ''
+    ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDXtAQqYoeQIlit4dE3zmjoivsh9ATe9/OSoGEscJXCd
+  '';
+
+  home.file.".ssh/zrbx9803.pub".text = ''
+    ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAe4Yqm8Tgm/pwn6wfO2FGJGg5h7LUSO2fDGtfRnynZX
+  '';
 }

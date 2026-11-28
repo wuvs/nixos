@@ -13,4 +13,5 @@
     ./ssh.nix
     ./tools.nix
   ];
+  home.sessionPath = ["$HOME/.local/bin"];
 }

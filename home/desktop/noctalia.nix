@@ -118,11 +118,18 @@ in {
         enabled = true;
       };
 
+      audio.colorize_icons = true;
+      dock.colorize_icons = true;
+      notification.colorize_icons = true;
+
       shell = {
-        app_icon_colorize = true;
         lang = "en";
         greeter_sync.auto_sync = true;
         launch_apps_as_systemd_services = true;
+        polkit_colorize_icons = true;
+        screen_time_colorize_icons = true;
+        launcher.colorize_icons = true;
+        window_switcher.colorize_icons = true;
       };
 
       theme = {
@@ -139,9 +146,9 @@ in {
 
       wallpaper = {
         directory = "~/Pictures/Wallpapers";
-        default.path = "~/Pictures/Wallpapers/3.png";
-        last.path = "~/Pictures/Wallpapers/3.png";
-        monitors."${host.monitor}".path = "~/Pictures/Wallpapers/3.png";
+        default.path = "~/Pictures/Wallpapers/6.jpg";
+        last.path = "~/Pictures/Wallpapers/6.jpg";
+        monitors."${host.monitor}".path = "~/Pictures/Wallpapers/6.jpg";
       };
     };
   };

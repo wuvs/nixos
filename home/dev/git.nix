@@ -26,5 +26,19 @@
         signingKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDXtAQqYoeQIlit4dE3zmjoivsh9ATe9/OSoGEscJXCd";
       };
     };
+
+    includes = [
+      {
+        condition = "gitdir:~/Projects/rust/torus/";
+        contents = {
+          user = {
+            name = "zrbx9803";
+            email = "zrbx9803@gmail.com";
+            signingKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAe4Yqm8Tgm/pwn6wfO2FGJGg5h7LUSO2fDGtfRnynZX";
+          };
+          "url \"git@github.com-zrbx9803:\"".insteadOf = "git@github.com:";
+        };
+      }
+    ];
   };
 }
