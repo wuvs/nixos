@@ -6,6 +6,7 @@
     ./fastfetch.nix
     ./htop.nix
     ./jetbrains.nix
+    ./luciole.nix
     ./naps2.nix
     ./nmap.nix
     ./prism.nix

@@ -30,12 +30,14 @@
     awscli2
     cosign
     google-cloud-sdk
-    zig
     zip
     powershell
     osslsigncode
     pkg-config
     logrotate
+    opensc
+    softhsm
+    # luciole
   ];
 
   programs.jq = {

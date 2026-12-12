@@ -136,19 +136,18 @@ in {
         builtin = "Noctalia";
         mode = "dark";
         source = "wallpaper";
-        wallpaper_scheme = "m3-content";
+        wallpaper_scheme = "vibrant";
 
         templates = {
-          builtin_ids = ["btop" "gtk3" "gtk4" "hyprland" "kitty" "qt"];
-          community_ids = ["claude-code" "brave-origin" "fastfetch" "pywalfox" "zed" "tmux" "fzf" "discord" "bat" "yazi" "spicetify" "opencode" "prismlauncher"];
+          builtin_ids = ["btop" "gtk3" "gtk4" "hyprland" "kitty" "qt" "luciole"];
+          community_ids = ["claude-code" "brave-origin" "fastfetch" "pywalfox" "zed" "tmux" "fzf" "discord" "bat" "yazi" "spicetify" "opencode" "prismlauncher" "zen-browser"];
         };
       };
 
       wallpaper = {
         directory = "~/Pictures/Wallpapers";
-        default.path = "~/Pictures/Wallpapers/6.jpg";
-        last.path = "~/Pictures/Wallpapers/6.jpg";
-        monitors."${host.monitor}".path = "~/Pictures/Wallpapers/6.jpg";
+        default.path = "~/Pictures/Wallpapers/8.jpg";
+        last.path = "~/Pictures/Wallpapers/8.jpg";
       };
     };
   };
