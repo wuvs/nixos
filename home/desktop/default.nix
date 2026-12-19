@@ -1,7 +1,7 @@
 {...}: {
   imports = [
-    ./hyprland.nix
     ./noctalia.nix
+    ./umbriel.nix
     ./theming.nix
     ./mime.nix
     ./user-dirs.nix

@@ -24,6 +24,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+
+    luciole.url = "github:noctalia-dev/luciole/cachix";
+
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
+
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";

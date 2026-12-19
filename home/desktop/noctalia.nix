@@ -1,5 +1,6 @@
 {
   host,
+  inputs,
   lib,
   pkgs,
   ...
@@ -60,6 +61,7 @@
 
   lockscreenWidgets = lib.mergeAttrsList (map mkLockscreenWidgets host.lockscreenOutputs);
 in {
+  imports = [inputs.noctalia.homeModules.default];
   home.packages = with pkgs; [
     brightnessctl
   ];
@@ -126,6 +128,7 @@ in {
         lang = "en";
         greeter_sync.auto_sync = true;
         launch_apps_as_systemd_services = true;
+        polkit_agent = true;
         polkit_colorize_icons = true;
         screen_time_colorize_icons = true;
         launcher.colorize_icons = true;
@@ -139,7 +142,7 @@ in {
         wallpaper_scheme = "vibrant";
 
         templates = {
-          builtin_ids = ["btop" "gtk3" "gtk4" "hyprland" "kitty" "qt" "luciole"];
+          builtin_ids = ["btop" "gtk3" "gtk4" "kitty" "qt" "luciole" "umbriel"];
           community_ids = ["claude-code" "brave-origin" "fastfetch" "pywalfox" "zed" "tmux" "fzf" "discord" "bat" "yazi" "spicetify" "opencode" "prismlauncher" "zen-browser"];
         };
       };

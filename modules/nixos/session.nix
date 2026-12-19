@@ -1,15 +1,15 @@
-{pkgs, ...}: {
-  programs.hyprland = {
-    enable = true;
-    xwayland.enable = true;
-    withUWSM = true;
-  };
+{
+  inputs,
+  pkgs,
+  ...
+}: {
+  imports = [inputs.noctalia-greeter.nixosModules.default];
 
   services.displayManager.noctalia-greeter = {
     enable = true;
     settings = {
       session = {
-        default = "Hyprland (uwsm-managed)";
+        default = "Umbriel";
       };
       appearance = {
         hide_logo = true;
@@ -22,9 +22,8 @@
       };
     };
   };
-  systemd.user.settings.Manager.DefaultLimitNOFILE = 524288;
 
-  services.gvfs.enable = true;
+  systemd.user.settings.Manager.DefaultLimitNOFILE = 524288;
 
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
